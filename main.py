@@ -4,3 +4,4 @@ def hello():
    return "Привет из ветки feature1"
 print("main коммит")
 print("rebase 1")
+print("feature 1")
