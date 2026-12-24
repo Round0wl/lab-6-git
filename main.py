@@ -5,3 +5,4 @@ def hello():
 print("main коммит")
 print("rebase 1")
 print("feature 1")
+print("feature 2")
